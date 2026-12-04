@@ -88,7 +88,7 @@ The data file is `data/us_multi_chain_retail_auto_qsr_locations_2026.csv`; the s
 
 ## How it was built
 
-The locations come from All the Places, which reads each chain's own store locator; this file uses its run of November 14, 2026, read on November 19, 2026. A chain is in a pack only where its locator gives its whole US network. Each category holds about 714 rows, drawn across every state in proportion to the category's locations, with at least two rows a state where the category is present. Repeated addresses and places that are not a business are left out. The file holds no phone number, email address or person's name: every row is a chain location.
+The locations come from All the Places, which reads each chain's own store locator; this file uses its run of November 14, 2026, read on November 19, 2026. Each category holds about 714 rows, drawn across every state in proportion to the category's locations, with at least two rows a state where the category is present. Repeated addresses and places that are not a business are left out. The file holds no phone number, email address or person's name: every row is a chain location.
 
 ## The full data on SpecStream
 
